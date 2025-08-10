@@ -10,7 +10,7 @@ This version includes significant improvements based on feedback and my own debu
 6. Better comments & documentation, especially for function headers.
 
 # Learning
-If you are usig this to learn linear regression, please know that the code currently sets the same weight to all input features and doesn't incorporate any noise. I highly recommend:
+If you are using this to learn linear regression, please know that the code currently sets the same weight to all input features and doesn't incorporate any noise. I highly recommend:
 1. defining different slopes for different variables, even programmatically with for loops
 2. introducing noise to the data, such as by adding or subtracting a float from [0, `MAX_NOISE`]
 2. changing the:
